@@ -16,7 +16,9 @@ Sonra kendime sordum: Ben bilgisayar mühendisiyim, neden kendi sistemimi kurmay
 
 Bu repo o sorunun cevabı.
 
-<img width="1073" height="1073" alt="logo" src="https://github.com/user-attachments/assets/f7072dd5-a3df-4e68-9f2d-c668fe64cfec" />
+<p align="center">
+  <img width="500" height="500" alt="logo" src="https://github.com/user-attachments/assets/f7072dd5-a3df-4e68-9f2d-c668fe64cfec" />
+</p>
 
 ---
 
